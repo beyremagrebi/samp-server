@@ -1,0 +1,11 @@
+C:\Users\GAMER\Downloads\Ron Daniel YT Gamemode Drop!\gamemodes\Kyle.pwn(25451) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+C:\Users\GAMER\Downloads\Ron Daniel YT Gamemode Drop!\gamemodes\Kyle.pwn(25453) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+C:\Users\GAMER\Downloads\Ron Daniel YT Gamemode Drop!\gamemodes\Kyle.pwn(25483) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+C:\Users\GAMER\Downloads\Ron Daniel YT Gamemode Drop!\gamemodes\Kyle.pwn(25484) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+C:\Users\GAMER\Downloads\Ron Daniel YT Gamemode Drop!\gamemodes\Kyle.pwn(25486) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+C:\Users\GAMER\Downloads\Ron Daniel YT Gamemode Drop!\gamemodes\Kyle.pwn(25487) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+C:\Users\GAMER\Downloads\Ron Daniel YT Gamemode Drop!\gamemodes\Kyle.pwn(25450) : èäåíòèôèêàòîðó ïðèñâîåíî çíà÷åíèå, íî îí íå èñïîëüçóåòñÿ: "CM"
+C:\Users\GAMER\Downloads\Ron Daniel YT Gamemode Drop!\gamemodes\Kyle.pwn(25486) : èäåíòèôèêàòîðó ïðèñâîåíî çíà÷åíèå, íî îí íå èñïîëüçóåòñÿ: "FW"
+C:\Users\GAMER\Downloads\Ron Daniel YT Gamemode Drop!\gamemodes\Kyle.pwn(25453) : èäåíòèôèêàòîðó ïðèñâîåíî çíà÷åíèå, íî îí íå èñïîëüçóåòñÿ: "TW"
+Pawn compiler 3.2.3664	 	 	Copyright (c) 1997-2016, ITB CompuPhase
+

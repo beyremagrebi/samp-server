@@ -1,0 +1,28 @@
+echo Executing Server Config...
+lanmode 0
+rcon_password ykzpzoby
+maxplayers 200
+port 7777
+hostname beyremRole play
+gamemode0 MORP11
+password
+filterscripts plamap android-check lsmap sfmap lvmap jobmap donationmap hangmap tollgatemap antiddos Anti_vpn
+plugins sampvoice.so sampvoice crashdetect.so whirlpool.so pawncmd.so sscanf.so streamer.so SKY.so mysql_static.so nativechecker.so pawn-memory.so FileFunctions.so
+announce 1
+chatlogging 1
+weburl www.asianreality-rp.ml
+onfoot_rate 40
+incar_rate 40
+weapon_rate 40
+stream_distance 300.0
+stream_rate 1000
+maxnpc 0
+logtimeformat [%H:%M:%S]
+language English/Filipino
+rcon 0
+query 1
+logqueries 1
+cookielogging 0
+cookiestimeout 0
+cookies 0
+ackslimit 13000

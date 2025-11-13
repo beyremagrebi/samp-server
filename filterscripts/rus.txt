@@ -1,0 +1,7 @@
+C:\Users\Neil\Downloads\BCRP\filterscripts\plamap.pwn(3557) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+C:\Users\Neil\Downloads\BCRP\filterscripts\plamap.pwn(37948) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+C:\Users\Neil\Downloads\BCRP\filterscripts\plamap.pwn(38025) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+C:\Users\Neil\Downloads\BCRP\filterscripts\plamap.pwn(38029) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+C:\Users\Neil\Downloads\BCRP\filterscripts\plamap.pwn(38048) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+Pawn compiler 3.2.3664	 	 	Copyright (c) 1997-2016, ITB CompuPhase
+
